@@ -36,11 +36,11 @@ Reports go out through Wordfence, Patchstack, Intigriti and vendor security team
 </picture>
 
 <table>
-  <tr><td align="center"><b>I</b></td><td><b>No finding without a run.</b> If I only deduced it, I say so.</td></tr>
-  <tr><td align="center"><b>II</b></td><td><b>No silence without a control.</b> The instrument has to fire on a known case before its silence means anything.</td></tr>
-  <tr><td align="center"><b>III</b></td><td><b>No report without its limits.</b> Each one says what is not demonstrated.</td></tr>
-  <tr><td align="center"><b>IV</b></td><td><b>No target without permission.</b> My own lab or a written scope, and coordinated disclosure.</td></tr>
-  <tr><td align="center"><b>V</b></td><td><b>No defeat erased.</b> A refuted note stays in the notebook, marked as refuted.</td></tr>
+  <tr><td align="center"><b>I</b></td><td><b>I call nothing fallen until I have watched it fall.</b> If I only worked it out in my head, I say so.</td></tr>
+  <tr><td align="center"><b>II</b></td><td><b>I do not trust silence until I have heard the bell.</b> A test that finds nothing counts only after it has caught something I knew was there.</td></tr>
+  <tr><td align="center"><b>III</b></td><td><b>I mark where my light ends.</b> Every report says what I could not prove.</td></tr>
+  <tr><td align="center"><b>IV</b></td><td><b>I draw my sword only where I have leave to.</b> My own lab or written permission, and the maker hears of it first.</td></tr>
+  <tr><td align="center"><b>V</b></td><td><b>I do not bury my defeats.</b> When I was wrong, the page stays in the notebook, marked as wrong.</td></tr>
 </table>
 
 <picture>
